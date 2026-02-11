@@ -1,0 +1,176 @@
+/* importar fonte do google */
+@import url('https://fonts.googleapis.com');
+
+body{
+    margin: 20px auto;
+     background-image: linear-gradient(to right, #72d1f0, lightblue, #1dacdc);
+     font-family: 'Roboto', sans-serif; /* fonte importada */
+}
+
+#geral{
+    background-color: white;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    width: 35%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border-radius: 10px;
+    margin: 0 auto;
+}
+
+#form{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+#formTarefas{
+    text-align: start;
+    justify-content: center;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+.inputTitulo, .inputResponsavel{
+    text-align: left;
+    width: 100%;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    height: 30px;
+    margin-top: 5px;
+    padding-left: 10px; /* Adiciona espaçamento interno à esquerda */
+}
+.inputDescricao{
+    text-align: left;
+    width: 100%;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    height: 80px;
+    margin-top: 5px;
+    resize: none;
+    padding-left: 10px ; /* Adiciona espaçamento interno à esquerda */
+    padding-top: 10px;
+}
+.inputTitulo::placeholder, .inputResponsavel::placeholder, .inputDescricao::placeholder{
+    text-align:left;
+    padding-left: 5px;
+    padding-top: 1px;
+}
+.tit{
+    font-weight: bold;
+    margin-top: 15px;
+}
+.inputPrioridade{
+    margin-top: 10px;
+}
+
+#btnAdicionar{
+     margin-top: 20px;
+     width: 100%;
+     height: 35px;
+     background-color: #1dacdc;
+     border: none;
+     border-radius: 5px;
+     font-size: 15px;
+     color: white;
+     margin-bottom: -10px;
+     cursor: pointer;
+}
+#btnAdicionar:hover{
+    background-color: #0c8cb8;
+    height: 38px;
+    transition: .2s;
+}
+
+#divListaTarefas{
+    width: 86%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    margin-bottom: 20px;
+}
+.tarefa{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+}
+
+.tarefaPrioridade{
+    margin-left: 20px;
+}
+.titulo{
+    font-size: 20px;
+    margin-bottom: -10px;
+}
+.tituloResponsavel{
+   margin-bottom: -10px;
+}
+.tituloResponsavel span{
+    font-weight: bold;
+}
+
+.caixa{
+    border-left: 5px solid #1dacdc;
+    background-color: rgba(128, 128, 128, 0.149);
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.tipoPrioridade {
+    font-weight: bold;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.tipoPrioridade.baixa {
+    color: green;
+    background-color:  rgba(0, 128, 0, 0.2);
+    width: 35px;
+    border-radius: 5px;
+    margin-top: -10px;
+}
+.tipoPrioridade.media {
+    color: orange;
+    background-color: rgba(255, 165, 0, 0.2);
+    width: 38px;
+    border-radius: 5px;
+    margin-top: -10px;
+}
+.tipoPrioridade.alta {
+    color: rgb(126, 4, 4);
+    background-color: rgba(255, 0, 0, 0.2);
+    width: 25px;
+    border-radius: 5px;
+    margin-top: -10px;
+}
+
+        @media (max-width: 768px) {
+            #geral {
+                width: 90%;
+                
+            }
+                #geral h1 {
+                font-size: 24px;
+                }
+                .inputTitulo, .inputResponsavel, .inputDescricao, .tit{
+                margin-left: -10px;
+                width:105%;
+                }
+                #btnAdicionar{
+                    margin-left: -10px;
+                    width: 110%;
+                }
+            
+        }
+
+

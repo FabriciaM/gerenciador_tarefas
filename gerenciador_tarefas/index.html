@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de tarefas</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <!-- importar fonte do google -->
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+</head>
+
+<body>
+    <div id="geral">
+        <h1>Gerenciador de tarefas</h1>
+
+        <!--Formulário de tarefas-->
+        <div id="form">
+            <form id="formTarefas">
+                <label for="titulo" class="tit">Tarefa</label><br>
+                <input type="text" name="titulo" id="titulo" class="inputTitulo" placeholder="Digite o título da tarefa" required><br>
+
+                <label for="responsavel" class="tit">Responsável</label><br>
+                <input type="text" name="responsavel" id="responsavel" class="inputResponsavel" placeholder="Nome do responsável" required><br>
+
+                <label for="descricao" class="tit">Descrição</label><br>
+                <textarea type="text" name="descricao" id="descricao" class="inputDescricao" placeholder="Descrição da tarefa" required></textarea><br>
+
+                <label for="prioridade" class="tit">Prioridade</label><br>
+                <input type="radio" name="prioridade" id="baixa" class="inputPrioridade" value="Baixa"> <label for="baixa" class="labelBaixa">Baixa</label>
+                <input type="radio" name="prioridade" id="media" class="inputPrioridade" value="Média"> <label for="media">Média</label>
+                <input type="radio" name="prioridade" id="alta" class="inputPrioridade" value="Alta"> <label for="alta">Alta</label>
+
+                <br><button type="submit" id="btnAdicionar">Adicionar tarefa</button>
+
+            </form>
+        </div>
+
+        <!--Lista de tarefas-->
+        <div id="divListaTarefas">
+
+        </div>
+    </div>
+
+
+</body>
+
+</html>
